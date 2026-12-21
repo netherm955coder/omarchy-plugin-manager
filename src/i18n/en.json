@@ -1,0 +1,18 @@
+{
+  " \u00b7 disabled": " \u00b7 disabled",
+  " \u00b7 enabled": " \u00b7 enabled",
+  "Add": "Add",
+  "Confirm plugin action": "Confirm plugin action",
+  "Disable": "Disable",
+  "Enable": "Enable",
+  "Enter a GitHub HTTPS repository URL.": "Enter a GitHub HTTPS repository URL.",
+  "GitHub HTTPS repository URL": "GitHub HTTPS repository URL",
+  "Invalid plugin ID.": "Invalid plugin ID.",
+  "Loaded %1 plugins.": "Loaded %1 plugins.",
+  "Operation failed (%1).": "Operation failed (%1).",
+  "Refresh": "Refresh",
+  "Remove": "Remove",
+  "Search plugins": "Search plugins",
+  "Update": "Update",
+  "Working\u2026": "Working\u2026"
+}

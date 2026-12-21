@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Omarchy Plugin Manager
+Comment=Browse installed Omarchy shell plugins, filter them, and invoke Omarchy’s own add, enable, disable, update and remove commands
+Exec=omarchy-plugin-manager
+Icon=omarchy-plugin-manager
+Terminal=false
+Categories=Utility;
+StartupWMClass=omarchy-plugin-manager

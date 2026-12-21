@@ -1,0 +1,3 @@
+# Research and positioning
+
+Omarchy 4.5+ has built-in `omarchy plugin add`, `enable`, `disable`, `update`, `remove`, `list --json` and `validate` commands. The GUI uses these native commands, so it does not implement a competing package manager. The [Omarchy plugin manual](https://omarchy.org/manual/shell-plugins/) documents manifest validation and local installation. The [community plugin registry](https://plugins.omarchy.org/) is a discovery source to evaluate in a later version. The current app improves visibility of the local inventory and makes its actions accessible in one window. Plugin source review remains essential because plugins execute inside the shell.
